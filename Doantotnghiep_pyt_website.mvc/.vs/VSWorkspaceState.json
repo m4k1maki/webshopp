@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\WebShop",
+    "\\WebShop\\Areas",
+    "\\WebShop\\Areas\\Admin",
+    "\\WebShop\\Areas\\Admin\\Controllers",
+    "\\WebShop\\Views"
+  ],
+  "SelectedNode": "\\WebShop\\Areas\\Admin\\Controllers\\AdminAccountsController.cs",
+  "PreviewInSolutionExplorer": false
+}
